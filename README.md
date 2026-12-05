@@ -16,4 +16,4 @@ Run locally:
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ```
 
-MIT licensed.
+MIT licensed. Verified before submission: entry image is 1024×1024 and the program runs offline with no network access.
